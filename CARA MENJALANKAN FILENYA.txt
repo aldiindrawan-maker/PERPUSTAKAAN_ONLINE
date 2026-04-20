@@ -1,0 +1,9 @@
+langkah langkah menjalankan nya
+1. extrack file rar didalam folder xampp/htdocs
+2. setelah di extrack import database dengan  nama db_sukses
+	langkah-langkah nya  buat db baru dengan nama db_sukses lalu import file dengan nama db_sukses.sql yang ada di dalam folder
+3. lalu jalankan seperti biasa yaitu  buka xampp lalu localhost/nama folder yang di htdocs tadi
+
+LOGIN ADMIN
+USER 	 :admin	
+PASSWORD :admin123
